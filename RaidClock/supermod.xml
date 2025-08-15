@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<mod
+    name="RAID-Clock"
+    description="Adds a HUD element that shows your wallclock time to the game"
+    author="shinrax2"
+    contact="https://modworkshop.net/mod/53464"
+    version="0.1"
+    disable_safe_mode="true"
+    min_sblt_version="2.0.0"
+    >
+
+    <updates>
+        <update
+            identifier="53464"
+            provider="modworkshop">
+        </update>
+    </updates>
+
+    <hooks>
+        <post hook_id="lib/managers/hudmanager" script_path="lua/HUDManager.lua" />
+        <post hook_id="lib/managers/menu/menucomponentmanager" script_path="lua/MenuComponentManager.lua" />
+        <pre hook_id="lib/entry" script_path="lua/Core.lua" />
+    </hooks>
+
+    <localization directory="loc" default="english">
+		<loc file="english.json" language="english" />
+		<loc file="german.json" language="german" />
+	</localization>
+</mod>

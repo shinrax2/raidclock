@@ -1,0 +1,11 @@
+{
+    "raidclock_menu_title" : "RaidClock",
+    "raidclock_menu_show_seconds" : "Show seconds",
+    "raidclock_menu_use_ampm" : "Use 12 hour format(am/pm)",
+    "raidclock_menu_alpha" : "Opaqueness",
+    "raidclock_menu_alpha_desc" : "Opaqueness of the HUD element, 0 = Non-Opaque, 1 = Opaque",
+    "raidclock_menu_y_offset" : "HUD Y Offset",
+    "raidclock_menu_y_offset_desc" : "Offset on the Y-Axis (up/down)",
+    "raidclock_menu_x_offset" : "HUD X Offset",
+    "raidclock_menu_x_offset_desc" : "Offset on the X-Axis (left/right)"
+}

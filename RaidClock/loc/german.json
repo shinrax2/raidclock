@@ -1,0 +1,11 @@
+{
+    "raidclock_menu_title" : "RaidClock",
+    "raidclock_menu_show_seconds" : "Zeige Sekunden",
+    "raidclock_menu_use_ampm" : "Nutze 12 Stunden Format(am/pm)",
+    "raidclock_menu_alpha" : "Deckkraft",
+    "raidclock_menu_alpha_desc" : "Deckkraft des HUD Elements, 0 = Keine Deckkraft, 1 = Volle Deckkraft",
+    "raidclock_menu_y_offset" : "HUD Y-Versatz",
+    "raidclock_menu_y_offset_desc" : "Versatz auf der Y-Achse (Hoch/Runter)",
+    "raidclock_menu_x_offset" : "HUD X-Versatz",
+    "raidclock_menu_x_offset_desc" : "Versatz auf der X-Achse (Links/Rechts)"
+}
